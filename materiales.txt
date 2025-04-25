@@ -1,0 +1,13 @@
+paleta de colores:
+#102E50
+#F5C45E
+#E78B48
+#BE3D2A
+#029ef8
+
+imagenes:
+https://i.ibb.co/TMKL0xzM/Proyecto-nuevo.png
+
+descripcion: 
+soy un adolescente de 14 años  llamado federico al cual le gustan mucho los videojugos y la programacion 
+conozco python y ya esta😎 .Mi color favorito es el azul 
